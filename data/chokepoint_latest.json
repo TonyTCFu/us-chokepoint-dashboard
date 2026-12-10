@@ -1,8 +1,8 @@
 {
   "dashboard_title": "美股卡脖子日更看板 (US Chokepoint Dashboard)",
-  "version_hash": "202612090456",
-  "updated_at_utc": "2026-12-09T04:56:23.761340Z",
-  "updated_at_shanghai": "2026-12-09 04:56:23 (UTC+8 美股12/08收盤定稿)",
+  "version_hash": "202612100856",
+  "updated_at_utc": "2026-12-10T08:56:54.904773Z",
+  "updated_at_shanghai": "2026-12-10 08:56:54 (UTC+8 美股12/09收盤定稿)",
   "moat_definition": "基準分純代表卡脖子關鍵技術深度與護城河排他性（評分不含估值，不隨股價波動）",
   "redlines_active": [
     "公網高可用：部署於 GitHub Pages 全球 CDN，不依賴本地設備",
@@ -46,13 +46,13 @@
       "institutional_flow": "外資主權基金與 Vanguard/BlackRock 核心超配，ADR 溢價率維持合理區間",
       "capital_flow": "全球半導體資金核心配置錨點，長線機構資金長期沉澱",
       "baseline_quote": {
-        "price": "337.64",
-        "prevClose": "340.80",
-        "changeAmt": "-3.16",
-        "changePct": "-0.93",
-        "time": "2026-12-08 16:05:12",
-        "isUp": false,
-        "isDown": true
+        "price": "341.43",
+        "prevClose": "337.64",
+        "changeAmt": "+3.79",
+        "changePct": "+1.12",
+        "time": "2026-12-09 16:04:29",
+        "isUp": true,
+        "isDown": false
       }
     },
     {
@@ -78,13 +78,13 @@
       "institutional_flow": "中長期法人部位鎖定，籌碼集中度高",
       "capital_flow": "AI 基礎設施資本支出持續淨流入",
       "baseline_quote": {
-        "price": "129.86",
-        "prevClose": "130.87",
-        "changeAmt": "-1.01",
-        "changePct": "-0.77",
-        "time": "2026-12-08 16:00:01",
-        "isUp": false,
-        "isDown": true
+        "price": "132.82",
+        "prevClose": "129.86",
+        "changeAmt": "+2.96",
+        "changePct": "+2.28",
+        "time": "2026-12-09 16:00:01",
+        "isUp": true,
+        "isDown": false
       }
     },
     {
@@ -110,11 +110,11 @@
       "institutional_flow": "中長期法人部位鎖定，籌碼集中度高",
       "capital_flow": "AI 基礎設施資本支出持續淨流入",
       "baseline_quote": {
-        "price": "1329.57",
-        "prevClose": "1333.57",
-        "changeAmt": "-4.00",
-        "changePct": "-0.30",
-        "time": "2026-12-08 16:00:01",
+        "price": "1309.24",
+        "prevClose": "1329.57",
+        "changeAmt": "-20.33",
+        "changePct": "-1.53",
+        "time": "2026-12-09 16:00:01",
         "isUp": false,
         "isDown": true
       }
@@ -142,11 +142,11 @@
       "institutional_flow": "中長期法人部位鎖定，籌碼集中度高",
       "capital_flow": "AI 基礎設施資本支出持續淨流入",
       "baseline_quote": {
-        "price": "312.04",
-        "prevClose": "310.22",
-        "changeAmt": "+1.82",
-        "changePct": "+0.59",
-        "time": "2026-12-08 16:00:01",
+        "price": "316.37",
+        "prevClose": "312.04",
+        "changeAmt": "+4.33",
+        "changePct": "+1.39",
+        "time": "2026-12-09 16:00:01",
         "isUp": true,
         "isDown": false
       }
@@ -174,11 +174,11 @@
       "institutional_flow": "美股 ADR 與場外存託交投活躍，全球 AI 專項主動型基金重點持倉",
       "capital_flow": "資金持續從傳統 DRAM 流入 HBM 高毛利純度標的",
       "baseline_quote": {
-        "price": "127.75",
-        "prevClose": "124.67",
-        "changeAmt": "+3.08",
-        "changePct": "+2.47",
-        "time": "2026-12-08 16:00:01",
+        "price": "133.79",
+        "prevClose": "127.75",
+        "changeAmt": "+6.04",
+        "changePct": "+4.73",
+        "time": "2026-12-09 16:00:01",
         "isUp": true,
         "isDown": false
       }
@@ -206,11 +206,11 @@
       "institutional_flow": "中長期法人部位鎖定，籌碼集中度高",
       "capital_flow": "AI 基礎設施資本支出持續淨流入",
       "baseline_quote": {
-        "price": "329.02",
-        "prevClose": "328.21",
-        "changeAmt": "+0.81",
-        "changePct": "+0.25",
-        "time": "2026-12-08 16:05:12",
+        "price": "336.56",
+        "prevClose": "329.02",
+        "changeAmt": "+7.54",
+        "changePct": "+2.29",
+        "time": "2026-12-09 16:04:29",
         "isUp": true,
         "isDown": false
       }
@@ -238,13 +238,13 @@
       "institutional_flow": "中長期法人部位鎖定，籌碼集中度高",
       "capital_flow": "AI 基礎設施資本支出持續淨流入",
       "baseline_quote": {
-        "price": "665.15",
-        "prevClose": "678.12",
-        "changeAmt": "-12.97",
-        "changePct": "-1.91",
-        "time": "2026-12-08 16:00:01",
-        "isUp": false,
-        "isDown": true
+        "price": "739.08",
+        "prevClose": "665.15",
+        "changeAmt": "+73.93",
+        "changePct": "+11.11",
+        "time": "2026-12-09 16:00:01",
+        "isUp": true,
+        "isDown": false
       }
     },
     {
@@ -270,11 +270,11 @@
       "institutional_flow": "中長期法人部位鎖定，籌碼集中度高",
       "capital_flow": "AI 基礎設施資本支出持續淨流入",
       "baseline_quote": {
-        "price": "739.55",
-        "prevClose": "731.42",
-        "changeAmt": "+8.13",
-        "changePct": "+1.11",
-        "time": "2026-12-08 16:05:12",
+        "price": "741.49",
+        "prevClose": "739.55",
+        "changeAmt": "+1.94",
+        "changePct": "+0.26",
+        "time": "2026-12-09 16:04:29",
         "isUp": true,
         "isDown": false
       }
@@ -302,11 +302,11 @@
       "institutional_flow": "中長期法人部位鎖定，籌碼集中度高",
       "capital_flow": "AI 基礎設施資本支出持續淨流入",
       "baseline_quote": {
-        "price": "76.95",
-        "prevClose": "76.15",
-        "changeAmt": "+0.80",
-        "changePct": "+1.05",
-        "time": "2026-12-08 16:05:12",
+        "price": "77.32",
+        "prevClose": "76.95",
+        "changeAmt": "+0.37",
+        "changePct": "+0.48",
+        "time": "2026-12-09 16:04:29",
         "isUp": true,
         "isDown": false
       }
@@ -334,11 +334,11 @@
       "institutional_flow": "中長期法人部位鎖定，籌碼集中度高",
       "capital_flow": "AI 基礎設施資本支出持續淨流入",
       "baseline_quote": {
-        "price": "178.85",
-        "prevClose": "174.77",
-        "changeAmt": "+4.08",
-        "changePct": "+2.33",
-        "time": "2026-12-08 16:05:12",
+        "price": "185.03",
+        "prevClose": "178.85",
+        "changeAmt": "+6.18",
+        "changePct": "+3.46",
+        "time": "2026-12-09 16:04:29",
         "isUp": true,
         "isDown": false
       }
@@ -366,13 +366,13 @@
       "institutional_flow": "中長期法人部位鎖定，籌碼集中度高",
       "capital_flow": "AI 基礎設施資本支出持續淨流入",
       "baseline_quote": {
-        "price": "188.97",
-        "prevClose": "190.42",
-        "changeAmt": "-1.45",
-        "changePct": "-0.76",
-        "time": "2026-12-08 16:00:01",
-        "isUp": false,
-        "isDown": true
+        "price": "191.72",
+        "prevClose": "188.97",
+        "changeAmt": "+2.75",
+        "changePct": "+1.46",
+        "time": "2026-12-09 16:00:01",
+        "isUp": true,
+        "isDown": false
       }
     },
     {
@@ -398,11 +398,11 @@
       "institutional_flow": "中長期法人部位鎖定，籌碼集中度高",
       "capital_flow": "AI 基礎設施資本支出持續淨流入",
       "baseline_quote": {
-        "price": "316.38",
-        "prevClose": "312.06",
-        "changeAmt": "+4.32",
-        "changePct": "+1.38",
-        "time": "2026-12-08 16:00:01",
+        "price": "325.98",
+        "prevClose": "316.38",
+        "changeAmt": "+9.60",
+        "changePct": "+3.03",
+        "time": "2026-12-09 16:00:01",
         "isUp": true,
         "isDown": false
       }
